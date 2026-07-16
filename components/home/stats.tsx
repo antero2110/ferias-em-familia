@@ -23,15 +23,15 @@ export default function Stats() {
     <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
 
       {/* Contagem / Dia da viagem */}
-      <div className="col-span-2 rounded-[28px] bg-sky-600 p-6 text-white shadow-xl md:col-span-1">
+      <div className="col-span-2 rounded-[28px] bg-sky-600 px-6 py-5 text-white shadow-xl md:col-span-1 md:p-6">
 
-        <CalendarDays size={36} />
+        <CalendarDays size={30} />
 
         <p className="mt-5 text-sm">
           {tripStatus.titulo}
         </p>
 
-        <h2 className="text-5xl font-black">
+        <h2 className="text-4xl font-black md:text-5xl">
           {tripStatus.valor}
         </h2>
 
