@@ -20,26 +20,42 @@ export default function Stats() {
   const flight = getFlight();
 
   return (
-    <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
+    <div className="grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-5">
 
-      {/* Contagem / Dia da viagem */}
-      <div className="col-span-2 rounded-[28px] bg-sky-600 px-6 py-5 text-white shadow-xl md:col-span-1 md:p-6">
+{/* Contagem */}
 
-        <CalendarDays size={30} />
+<div className="col-span-2 rounded-[24px] bg-sky-600 px-5 py-4 text-white shadow-xl md:col-span-1 md:rounded-[28px] md:p-6">
 
-        <p className="mt-5 text-sm">
-          {tripStatus.titulo}
-        </p>
+  <div className="flex items-center justify-between">
 
-        <h2 className="text-4xl font-black md:text-5xl">
+    <div>
+
+      <p className="text-sm uppercase tracking-wider opacity-90">
+        {tripStatus.titulo}
+      </p>
+
+      <div className="mt-1 flex items-end gap-2">
+
+        <span className="text-5xl font-black md:text-6xl">
           {tripStatus.valor}
-        </h2>
+        </span>
 
-        <p>
+        <span className="mb-1 text-lg">
           {tripStatus.legenda}
-        </p>
+        </span>
 
       </div>
+
+    </div>
+
+    <CalendarDays
+      size={38}
+      className="opacity-90"
+    />
+
+  </div>
+
+</div>
 
       {/* Voo */}
 
