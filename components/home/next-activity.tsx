@@ -8,7 +8,7 @@ export default function NextActivity() {
   return (
     <section
       className="
-        rounded-[32px]
+        rounded-[28px] md:rounded-[32px]
         border
         border-cyan-200/40
         bg-gradient-to-r
@@ -16,7 +16,7 @@ export default function NextActivity() {
         via-sky-100/30
         to-cyan-50/20
         backdrop-blur-xl
-        p-8
+        p-5 md:p-8
         shadow-2xl
       "
     >
@@ -32,7 +32,7 @@ export default function NextActivity() {
 
         <div className="flex-1">
 
-          <h2 className="text-5xl font-black text-slate-900">
+          <h2 className="text-2xl md:text-5xl font-black text-slate-900">
             {next.titulo}
           </h2>
 

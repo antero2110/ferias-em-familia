@@ -20,10 +20,10 @@ export default function Stats() {
   const flight = getFlight();
 
   return (
-    <div className="grid gap-5 md:grid-cols-5">
+    <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
 
       {/* Contagem / Dia da viagem */}
-      <div className="rounded-[28px] bg-sky-600 p-6 text-white shadow-xl">
+      <div className="col-span-2 rounded-[28px] bg-sky-600 p-6 text-white shadow-xl md:col-span-1">
 
         <CalendarDays size={36} />
 
@@ -43,7 +43,7 @@ export default function Stats() {
 
       {/* Voo */}
 
-      <div className="rounded-[28px] bg-white p-6 shadow-xl">
+      <div className="rounded-[28px] bg-white p-5 shadow-xl">
 
         <Plane size={36} />
 
@@ -59,7 +59,7 @@ export default function Stats() {
 
       {/* Clima */}
 
-      <div className="rounded-[28px] bg-white p-6 shadow-xl">
+      <div className="rounded-[28px] bg-white p-5 shadow-xl">
 
         <Sun
           size={36}
@@ -88,7 +88,7 @@ export default function Stats() {
 
       {/* Maré */}
 
-<div className="rounded-[28px] bg-white p-6 shadow-xl">
+<div className="rounded-[28px] bg-white p-5 shadow-xl">
 
   <Plane size={36} />
 
@@ -108,7 +108,7 @@ export default function Stats() {
 
       {/* Próxima atividade */}
 
-      <div className="rounded-[28px] bg-white p-6 shadow-xl">
+      <div className="rounded-[28px] bg-white p-5 shadow-xl">
 
         <MapPin
           size={36}
