@@ -9,7 +9,7 @@ export default function Hero() {
         alt="Porto Seguro"
         fill
         priority
-        className="object-cover object-[center_35%]"
+        className="object-cover object-[center_28%]"
       />
 
       <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
