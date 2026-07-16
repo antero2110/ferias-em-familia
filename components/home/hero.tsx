@@ -4,13 +4,13 @@ export default function Hero() {
   return (
     <section className="relative h-[50vh] md:h-[75vh] overflow-hidden">
 
-      <Image
-        src="/images/hero.jpg"
-        alt="Porto Seguro"
-        fill
-        priority
-        className="object-cover object-[center_35%]"
-      />
+<Image
+  src="/porto-seguro.jpg"
+  alt="Porto Seguro"
+  fill
+  priority
+  className="object-cover object-[78%_center] md:object-center"
+/>
 
       <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
 

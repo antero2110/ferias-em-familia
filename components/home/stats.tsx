@@ -10,17 +10,15 @@ import {
 
 import { useWeather } from "@/hooks/useWeather";
 import { getTripStatus } from "@/utils/countdown";
-import { getNextActivity } from "@/utils/nextActivity";
 import { getFlight } from "@/utils/flight";
 
 export default function Stats() {
   const weather = useWeather();
   const tripStatus = getTripStatus();
-  const next = getNextActivity();
   const flight = getFlight();
 
   return (
-    <div className="grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-5">
+    <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
 
 {/* Contagem */}
 
@@ -121,29 +119,6 @@ export default function Stats() {
   </p>
 
 </div>
-
-      {/* Próxima atividade */}
-
-      <div className="rounded-[28px] bg-white p-5 shadow-xl">
-
-        <MapPin
-          size={36}
-          className="text-red-500"
-        />
-
-        <p className="mt-5 text-sm text-slate-500">
-          Próxima atividade
-        </p>
-
-        <h2 className="text-xl font-bold">
-          {next.icone} {next.titulo}
-        </h2>
-
-        <p className="text-sm">
-          {next.data} • {next.horario}
-        </p>
-
-      </div>
 
     </div>
   );
